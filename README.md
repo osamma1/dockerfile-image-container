@@ -7,7 +7,7 @@
 ## Screenshots
 
 ### Docker Images
-![Docker Images](screenshots/docker_images.png)
+![Docker Images](screenshots/docker_image.PNG)
 
 ### Running Containers
-![Running Containers](screenshots/docker_containers.png)
+![Running Containers](screenshots/docker_containers.PNG)
